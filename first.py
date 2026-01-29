@@ -1,2 +1,2 @@
-name = input()
-print(f"привет , {name}")
+n = int(input())
+print(f"квадрат числа {n} равен {n ** 2}")

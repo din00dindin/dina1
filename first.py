@@ -1,5 +1,4 @@
-n = input()
-if n == "python123":
-    print("верно")
-else:
-    print("ошибка")
+i = 1
+while i <= 5:
+    print(i, end= " ")
+    i += 1

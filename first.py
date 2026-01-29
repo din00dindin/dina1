@@ -1,4 +1,3 @@
-word = input()
-n = int(input())
-for i in range(n):
-    print(word,end=" ")
+a = int(input("a: "))
+b = int(input("b: "))
+print(max(a, b))

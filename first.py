@@ -1,3 +1,3 @@
-a = int(input())
-b = int(input())
-print(abs(a - b))
+name = input()
+major = input()
+print(f"{name}- это отличный {major}!")

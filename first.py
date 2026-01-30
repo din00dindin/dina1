@@ -1,5 +1,3 @@
-n = int(input())
-if n == 7:
-    print("счастливое число")
-else:
-    print("обычное число")
+a = int(input())
+b = int(input())
+print(abs(a - b))

@@ -1,3 +1,2 @@
-login = input()
-if login != "admin":
-    print("доступ запрещен")
+for i in range(1, 5):
+    print(i ** 2, end=" ")

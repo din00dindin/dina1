@@ -1,2 +1,5 @@
-n = int(input())
-print(f"результат:{n * 10}")
+n = input()
+if n == " ":
+    print("пусто")
+else:
+    print("текст есть")
